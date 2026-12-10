@@ -11,13 +11,13 @@
   "theme_color": "#2f6150",
   "categories": ["health", "fitness", "lifestyle"],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Мои пути", "url": "./#paths", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Дневник питания", "url": "./#tools", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Прогресс", "url": "./#prog", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Мои пути", "url": "./#paths", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Дневник питания", "url": "./#tools", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Прогресс", "url": "./#prog", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }
