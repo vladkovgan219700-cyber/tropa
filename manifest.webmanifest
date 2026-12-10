@@ -1,0 +1,23 @@
+{
+  "name": "Тропа — йога, сила, дыхание, медитация",
+  "short_name": "Тропа",
+  "description": "Развитие тела и сознания: маршруты по йоге, калистенике, дыханию и медитации, собственные программы, питание и прогресс.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f3ee",
+  "theme_color": "#2f6150",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Мои пути", "url": "./#paths", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Дневник питания", "url": "./#tools", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Прогресс", "url": "./#prog", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
