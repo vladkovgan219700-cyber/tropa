@@ -7,8 +7,8 @@
 <title>Тропа — йога, сила, дыхание, медитация</title>
 <meta name="claude:search" content="Мобильное приложение для развития тела и сознания в духе Duolingo: карты обучения по йоге, калистенике, дыхательным практикам и медитации, с уроками, таймером, уровнями и наградами. Пользователь проходит опрос, получает персональный маршрут, занимается с таймером, ведёт дневник питания, воды и веса, собирает свои тренировки. Спокойный wellness-дизайн с зелёной тропой, светлая и тёмная тема; три версии оформления — классическая, игровая с персонажем Тропиком и строгая минималистичная — переключаются в профиле (Classic, Playful, Premium); в профиле также личные данные, уведомления, геолокация и погодные рекомендации.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon-64.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Тропа">
@@ -915,7 +915,7 @@ async function syncSW(){if(!('caches' in window))return;const N=S.notif,act=S.hi
  const c=await caches.open('tropa-state');await c.put('/__tropa_plan',new Response(JSON.stringify(plan),{headers:{'content-type':'application/json'}}))}
 async function notifyNow(){try{if(!S.notif.on||!('Notification' in window)||Notification.permission!=='granted')return;
  if(SWR&&SWR.active){await syncSW();SWR.active.postMessage('check-reminder');return}
- const t=remindDue(),k='tropa.shown';if(!t||localStorage.getItem(k)===today())return;new Notification('Тропа',{body:t,icon:'icons/icon-192.png'});localStorage.setItem(k,today())}catch(e){}}
+ const t=remindDue(),k='tropa.shown';if(!t||localStorage.getItem(k)===today())return;new Notification('Тропа',{body:t,icon:'icon-192.png'});localStorage.setItem(k,today())}catch(e){}}
 setInterval(notifyNow,60000);document.addEventListener('visibilitychange',()=>{if(document.hidden){try{syncSW()}catch(e){}}});
 /* Погода: Open-Meteo, бесплатно и без ключа. По координатам или по городу. Ручной выбор на сегодня имеет приоритет. */
 const WMO=c=>c<=1?'sun':c<=3||c===45||c===48?'cloud':(c>=71&&c<=77)||c===85||c===86?'cold':'rain';
