@@ -2,7 +2,7 @@
    Чтобы пользователи получили новую версию сайта, увеличьте номер VERSION. */
 const VERSION = 'tropa-v1';
 const CORE = ['./', './index.html', './nutrition-data.js', './manifest.webmanifest',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/badge-96.png', './icons/apple-touch-icon.png'];
+  './icon-192.png', './icon-512.png', './badge-96.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -66,7 +66,7 @@ async function checkReminder() {
   if (plan.date === day && plan.done) return;
   const body = plan.date === day ? plan.text : plan.generic;
   await self.registration.showNotification('Тропа', {
-    body, tag: 'tropa-remind', icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', lang: 'ru'
+    body, tag: 'tropa-remind', icon: 'icon-192.png', badge: 'badge-96.png', lang: 'ru'
   });
   await c.put('/__tropa_shown', new Response(day));
 }
